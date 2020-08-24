@@ -5,7 +5,7 @@ This library was developed by the School of Arts and Sciences at the University 
 ## Before issuing a pull request you should:
 * Add tests for all new functionality
 * Add config scripts for any test configuration to Interfolio data that is necessary to run the tests
-* Execute ```npm run test`` to ensure all tests pass
+* Execute ```npm run test``` to ensure all tests pass
 * Execute ```npm run lint``` to ensure that added code conforms to specifications
 * Execute ```npm run format``` to ensure code is formatted to specifications
 * Rebase your repo to the current "main" branch
