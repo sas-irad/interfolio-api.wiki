@@ -6,8 +6,11 @@ The API and Folder hierarchy of the code attempts to follow a similar system as 
 
 This doesn't always work out exactly, especially as more GraphQL resources are implemented, but as much as possible it should follow that general structure.
 # Commenting Code
+This project uses [Type Doc](https://typedoc.org) to generate the API documentation available at (https://sas-irad.github.io/interfolio-api/).  All classes, methods and parameters should be annotated appropriately.  Each function should also have an example of the function call tagged with the @example tag.
 
-# Linting code
+# Linting/Formatting code
+The linter is defined in the system and can be checked by running: ```npm run lint```.
+There is also a function to automatically update your code to conform to standards which can be executed by running: ```npm run format```
 
 # Parameter/Attribute Names
 
