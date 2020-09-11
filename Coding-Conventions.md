@@ -13,7 +13,59 @@ The linter is defined in the system and can be checked by running: ```npm run li
 There is also a function to automatically update your code to conform to standards which can be executed by running: ```npm run format```
 
 # Parameter/Attribute Names
+## A Note on CamelCase vs. Underscore
 
-# Testing
+The case battle rages on!  Since camel case is the generally excepted format for Javascript/Typescript
+most parameter/attribute names are in camel case (e.g ```packetId``` instead of ```packet_id```).  However, 
+many of the Interfolio API endpoints return and accept data elements using underscores.  The general rule used in
+this library is if data is coming back directly from the api or being sent directly to the api the case will 
+match the format required/returned by the Interfolio API (usually underscore).  Otherwise the parameter/attribute names
+will be in camel case.
 
 # Nested Interfolio Data Structures
+In many cases, when Intefolio API endpoints return a nested data structure, the nested elements have an additional layer in the 
+object that is returned.  As this creates extra steps and confusion when utilizing the returned data these extra levels
+are generally removed after the data is retrieved.
+
+For example: 
+The following 
+```js
+{
+  packetId: 99999,
+  workflow_steps: [
+    {
+      workflow_step: {
+        id: 1,
+        name: "Step 1",
+        ...
+      }
+    },
+    {
+      workflow_step: {
+        id: 2,
+        name: "Step 2",
+        ...
+      }
+    }
+  ]
+}
+```
+
+is converted to
+```js
+{
+  packetId: 99999,
+  workflow_steps: [
+    {
+      id: 1,
+      name: "Step 1",
+      ...
+    },
+    {
+      id: 2,
+      name: "Step 2",
+      ...
+    }
+  ]
+}
+```
