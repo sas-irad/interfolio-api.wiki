@@ -1,4 +1,4 @@
-This library has automated test to ensure that all API calls can be called as expected.
+This library has comprehensive tests to ensure that all API calls can be called as expected.
 
 ## Obtaining an API account
 API accounts can be obtained by contacting Interfolio.  They will provide you with a public and private key which is used to authenticate all API tests.  This will be needed both for setting up tests and running calls to the API.
