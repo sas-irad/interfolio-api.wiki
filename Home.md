@@ -4,3 +4,4 @@ This library was developed by the School of Arts and Sciences at the University 
 
 * [Setup Testing](https://github.com/sas-irad/interfolio-api/wiki/Testing)
 * [Contributing to interfolio-api](https://github.com/sas-irad/interfolio-api/wiki/Contributing-to-interfolio-api)
+* [Coding Conventions](https;//github.com/sas-irad/interfolio-api/wiki/Coding-Conventions)
