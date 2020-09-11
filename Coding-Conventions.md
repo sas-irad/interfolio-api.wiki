@@ -12,8 +12,7 @@ This project uses [Type Doc](https://typedoc.org) to generate the API documentat
 The linter is defined in the system and can be checked by running: ```npm run lint```.
 There is also a function to automatically update your code to conform to standards which can be executed by running: ```npm run format```
 
-# Parameter/Attribute Names
-## A Note on CamelCase vs. Underscore
+# Parameter/Attribute Names - The Camel vs. the Underscore
 
 The case battle rages on!  Since camel case is the generally excepted format for Javascript/Typescript
 most parameter/attribute names are in camel case (e.g ```packetId``` instead of ```packet_id```).  However, 
@@ -25,7 +24,7 @@ will be in camel case.
 # Nested Interfolio Data Structures
 In many cases, when Intefolio API endpoints return a nested data structure, the nested elements have an additional layer in the 
 object that is returned.  As this creates extra steps and confusion when utilizing the returned data these extra levels
-are generally removed after the data is retrieved.
+should generally be removed by your function after the data is retrieved from Interfolio.
 
 For example: 
 The following 
