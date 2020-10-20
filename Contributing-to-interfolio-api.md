@@ -1,6 +1,6 @@
 # Background
 
-As the library is rather incomplete all contributions are very welcom.
+As the library is rather incomplete all contributions are very welcome.
 
 ## Before issuing a pull request you should:
 * Add tests for all new functionality
