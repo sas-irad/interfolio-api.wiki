@@ -8,5 +8,6 @@ As the library is rather incomplete all contributions are very welcome.
 * Execute ```npm run test``` to ensure all tests pass
 * Execute ```npm run lint``` to ensure that added code conforms to specifications
 * Execute ```npm run format``` to ensure code is formatted to specifications
+* Execute ```npm run make-docs``` to update auto generated documentation
 * Rebase your repo to the current "main" branch
 * Submit pull request
