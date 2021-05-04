@@ -15,3 +15,4 @@ As the library is rather incomplete all contributions are very welcome.
 ## Publishing changes to NPM
 * Do all of the above pull request steps
 * Execute ```npm version <version #>``` For alpha version number should something like "1.0.0-alpha.8"
+* Execute ```npm publish```
