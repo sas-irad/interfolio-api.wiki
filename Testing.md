@@ -9,14 +9,7 @@ To initialize both the credentials and the necessary Interfolio data to run the 
 ```bash
 npm run init-tests
 ```
-This will both create/update the configuration for the tests (saved at ```/tests/config/test-config.json```), as well as create the necessary data in Interfolio to run the tests against.
-
-# Running Tests
-Running the tests is a simple as executing the following command:
-```
-npm run test
-```
-This uses the credentials saved in ```/tests/config/test-config.json``` which should initially be created as the following:
+This will both create/update the configuration for the tests (saved at ```/tests/config/test-config.json```), as well as create the necessary data in Interfolio to run the tests against.  It should initially be created with the following:
 ```
 {
     "apiConfig": {
@@ -28,6 +21,14 @@ This uses the credentials saved in ```/tests/config/test-config.json``` which sh
     }
 }
 ```
+
+# Running Tests
+Running the tests is a simple as executing the following command:
+```
+npm run test
+```
+This uses the credentials saved in ```/tests/config/test-config.json```:
+
 
 # Adding New Tests
 When adding new functionality to the library, before a pull request will be accepted, tests which cover the added functionality must be implemented.  These tests should be created in a subdirectory of the ```/tests``` folder which corresponds to the location in the ```/src``` folder.
