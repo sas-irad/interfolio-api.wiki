@@ -22,7 +22,7 @@ This uses the credentials saved in ```/tests/config/test-config.json``` which sh
     "apiConfig": {
         "restUrl": "https://logic.interfolio.com", //or "logic-sandbox"
         "graphQlUrl": "https://caasbox.interfolio.com",
-        "tenantId": 31697,
+        "tenantId": 99999,
         "privateKey": "Interfolio supplied private key",
         "publicKey": "Interfolio supplied public key"
     }
