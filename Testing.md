@@ -16,7 +16,18 @@ Running the tests is a simple as executing the following command:
 ```
 npm run test
 ```
-This uses the credentials saved in ```/tests/config/test-config.json``` 
+This uses the credentials saved in ```/tests/config/test-config.json``` which should initially be created as the following:
+```
+{
+    "apiConfig": {
+        "restUrl": "https://logic.interfolio.com", //or "logic-sandbox"
+        "graphQlUrl": "https://caasbox.interfolio.com",
+        "tenantId": 31697,
+        "privateKey": "Interfolio supplied private key",
+        "publicKey": "Interfolio supplied public key"
+    }
+}
+```
 
 # Adding New Tests
 When adding new functionality to the library, before a pull request will be accepted, tests which cover the added functionality must be implemented.  These tests should be created in a subdirectory of the ```/tests``` folder which corresponds to the location in the ```/src``` folder.
