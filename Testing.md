@@ -5,22 +5,16 @@ API accounts can be obtained by contacting Interfolio.  They will provide you wi
 
 # Initializing Test Data in Interfolio
 
-To initialize both the credentials and the necessary Interfolio data to run the tests, the following command should be run.
+To initialize both the credentials and the necessary Interfolio data to run the tests, a ```tests/config/test-config.js``` file must be created.
+
 ```bash
-npm run init-tests
+# create an empty object in file tests/config/test-config.js
+npm run create
+# initialize the api credentials and test data in Interfolio and save to the config file just created
+npm run init-test-data
 ```
-This will both create/update the configuration for the tests (saved at ```/tests/config/test-config.json```), as well as create the necessary data in Interfolio to run the tests against.  It should initially be created with the following:
-```
-{
-    "apiConfig": {
-        "restUrl": "https://logic.interfolio.com", //or "logic-sandbox"
-        "graphQlUrl": "https://caasbox.interfolio.com",
-        "tenantId": 99999,
-        "privateKey": "Interfolio supplied private key",
-        "publicKey": "Interfolio supplied public key"
-    }
-}
-```
+This will both create/update the configuration for the tests (saved at ```/tests/config/test-config.json```), as well as create the necessary data in Interfolio to run the tests against.  It should initially be created with an empty object:
+
 
 # Running Tests
 Running the tests is a simple as executing the following command:
