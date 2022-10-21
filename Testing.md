@@ -9,7 +9,7 @@ To initialize both the credentials and the necessary Interfolio data to run the 
 
 ```bash
 # create an empty object in file tests/config/test-config.js
-npm run create
+npm run create-test-config
 # initialize the api credentials and test data in Interfolio and save to the config file just created
 npm run init-test-data
 ```
