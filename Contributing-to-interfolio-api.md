@@ -14,5 +14,5 @@ As the library is rather incomplete all contributions are very welcome.
 ## Publishing changes to NPM
 * Do all of the above pull request steps
 * Execute ```npm version <version #>``` For alpha version number should something like "1.0.0-alpha.8"
-* Execute ```npm publish```
+* Execute ```npm publish --tag [tagname]```
 * To move dist tag execute (for alpha) ```npm dist-tag add @sas-irad/interfolio-api@1.0.0-alpha.[X] alpha```
